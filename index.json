@@ -110,7 +110,7 @@
 			"organization": "Catholic Health",
 			"location": { "city": "Melville", "state": "New York",	"country": "United States" },
 			"title": "Systems Analyst",
-			"description": "Provided technical support for clinical and administrative front desk staff at various practices and facilities within the health system using Epic's Cadence (Scheduling) and Prelude (Registration) systems in registering patients and scheduling appointments and utilized Excel-based test scripts.",
+			"description": "Provided technical support for clinical and administrative front desk staff at various practices and facilities using Epic's Cadence (Scheduling) and Prelude (Registration) systems in registering patients and scheduling appointments and utilized Excel-based test scripts.",
 			"start_date": "January 2020",
 			"end_date": "June 2021"
 		},
@@ -118,7 +118,7 @@
 			"organization": "The Coder School",
 			"location": { "city": "Roslyn",	"state": "New York", "country": "United States" },
 			"title": "Code Coach",
-			"description": "Assisted in tutoring and mentoring kids in developing computer programming skills in a variety of languages and tools such as Python, JavaScript, and Repl.it.",
+			"description": "Assisted in tutoring and mentoring kids in developing computer programming skills in a variety of languages such as Python, JavaScript with tools like Repl.it.",
 			"start_date": "April 2019",
 			"end_date": "December 2019"
 		},
